@@ -2,13 +2,13 @@
   "offset": 179899542,
   "pozisyonlar": {},
   "taranan": {
-    "BTC_USDT": 1798210800,
+    "BTC_USDT": 1798308000,
     "ZEC_USDT": 1798212600,
-    "ETH_USDT": 1798210800,
-    "SOL_USDT": 1798210800,
+    "ETH_USDT": 1798308000,
+    "SOL_USDT": 1798309800,
     "XRP_USDT": 1798212600
   },
   "son_ozet": "2026-12-22 18",
-  "ai_gun": "2026-12-25",
-  "ai_sayac": 1
+  "ai_gun": "2026-12-26",
+  "ai_sayac": 2
 }
